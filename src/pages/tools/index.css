@@ -1,0 +1,197 @@
+.tools-container {
+  padding: 16px;
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+
+.tools-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 24px;
+  color: #333;
+}
+
+.download-form {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.09);
+}
+
+.form-item {
+  margin-bottom: 16px;
+}
+
+.form-item label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+}
+
+.input {
+  width: 100%;
+  padding: 12px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #d9d9d9;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #1890ff;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
+}
+
+.download-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #1890ff;
+  color: #fff;
+  border-width: 0;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.download-btn:hover {
+  background-color: #40a9ff;
+}
+
+.download-btn:disabled {
+  background-color: #d9d9d9;
+  cursor: not-allowed;
+}
+
+.job-list {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.09);
+}
+
+.job-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.empty-jobs {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+  font-size: 16px;
+}
+
+.jobs-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.job-item {
+  border-width: 1px;
+  border-style: solid;
+  border-color: #d9d9d9;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.job-item:hover {
+  border-color: #1890ff;
+  box-shadow: 0 2px 8px rgba(24, 144, 255, 0.15);
+}
+
+.job-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.job-name {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+}
+
+.job-status {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.job-status.idle {
+  background-color: #f0f0f0;
+  color: #666;
+}
+
+.job-status.running {
+  background-color: #e6f7ff;
+  color: #1890ff;
+}
+
+.job-status.success {
+  background-color: #f6ffed;
+  color: #52c41a;
+}
+
+.job-status.failed {
+  background-color: #fff2f0;
+  color: #ff4d4f;
+}
+
+.job-progress {
+  margin-bottom: 12px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background-color: #f0f0f0;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 4px;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: #1890ff;
+  border-radius: 4px;
+  transition: width 0.3s;
+}
+
+.progress-text {
+  font-size: 12px;
+  color: #666;
+  text-align: right;
+}
+
+.job-result {
+  margin-top: 12px;
+}
+
+.job-result a {
+  color: #1890ff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.job-result a:hover {
+  text-decoration: underline;
+}
+
+.job-error {
+  margin-top: 12px;
+  padding: 8px;
+  background-color: #fff2f0;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #ff4d4f;
+}
